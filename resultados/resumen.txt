@@ -1,0 +1,24 @@
+Productos: 334863  Relaciones: 925872  Categorias: 75149  Semilla: 2026
+
+[1] Saltos entre productos (1000 origenes)
+  amazon: distancia media 11.9449, el 90 % de parejas a 16 saltos o menos, maxima observada 44
+  aleatoria: distancia media 7.62094, el 90 % de parejas a 9 saltos o menos, maxima observada 14
+  a 1 saltos o menos: 6.043 productos de media (0.00180462 % del catalogo)
+  a 2 saltos o menos: 44.426 productos de media (0.013267 % del catalogo)
+  a 3 saltos o menos: 161.386 productos de media (0.0481948 % del catalogo)
+  a 5 saltos o menos: 2040.56 productos de media (0.609372 % del catalogo)
+
+[2] BFS frente a BFS bidireccional (1000 parejas)
+  misma distancia en las 1000 parejas
+  BFS:           162502 visitados, 8.4743 ms de media
+  Bidireccional: 4431.79 visitados, 0.132589 ms de media
+
+[3] Cestas sospechosas (1000 de cada tipo, 4 productos)
+  normal: distancia media 6.66017
+  azar: distancia media 11.8615
+  superventas: distancia media 8.51983
+  mixta: distancia media 9.14367
+  Regla 'media > 12': falsas alarmas 4.6 %, detecta azar 42.8 % superventas 0.5 % mixta 9.2 %
+  Regla 'maxima > 15': falsas alarmas 4.2 %, detecta azar 34.9 % superventas 1.5 % mixta 18.3 %
+
+Resultados guardados en resultados/
